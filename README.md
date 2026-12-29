@@ -116,5 +116,5 @@ Uma estrada só: cada fase serve às duas frentes ao mesmo tempo, e cada fase te
 
 Isso aqui é só o começo. Em janeiro: estreia da temporada 2, plano de anúncios, portfólio no GitHub e o primeiro passo do plano QA/dev/IA.
 
-**Protocolo Programação Zero** — página: https://protocoloprogzero.netlify.app/ · Instagram e YouTube: @protocoloprogzero · TikTok: @_protocoloprogzer
+**Protocolo Programação Zero** — página: https://protocoloprogzero.netlify.app/ · Instagram: [@protocoloprogzero](https://www.instagram.com/protocoloprogzero/) · YouTube: [@protocoloprogzero](https://www.youtube.com/@protocoloprogzero) · TikTok: [@_protocoloprogzer](https://www.tiktok.com/@_protocoloprogzer)
 **Sombra: O Despertar** — Instagram: @sombraodespertar · TikTok: sombrao.despertar
